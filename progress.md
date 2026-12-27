@@ -36,3 +36,4 @@
 - Entry 36 (Gold push)
 - Entry 37 (Gold push)
 - Entry 38 (Gold push)
+- Entry 39 (Gold push)
