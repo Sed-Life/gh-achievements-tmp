@@ -23,3 +23,4 @@
 - Entry 23 (Gold push)
 - Entry 24 (Gold push)
 - Entry 25 (Gold push)
+- Entry 26 (Gold push)
